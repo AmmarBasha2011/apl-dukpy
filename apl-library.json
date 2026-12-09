@@ -1,20 +1,20 @@
 {
-  "name": "dukpy",
-  "package": "dukpy",
-  "version": "1.0.0",
-  "title": "مكتبة dukpy — مكتبة dukpy للغة APL للغة APL",
-  "description": "مكتبة dukpy للغة APL. كلمات عربية للغة APL تلف حزمة dukpy.",
-  "entry": "dukpy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "dukpy"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "dukpy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-dukpy"
+ "name": "dukpy",
+ "package": "dukpy",
+ "version": "1.0.0",
+ "title": "مكتبة dukpy للغة APL",
+ "description": "مكتبة dukpy للغة APL. كلمات عربية للغة APL تلف حزمة dukpy.",
+ "entry": "dukpy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "dukpy"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "dukpy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-dukpy"
 }
