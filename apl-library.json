@@ -3,7 +3,7 @@
  "package": "dukpy",
  "version": "1.0.0",
  "title": "مكتبة dukpy للغة APL",
- "description": "مكتبة dukpy للغة APL. كلمات عربية للغة APL تلف حزمة dukpy.",
+ "description": "تشغيل جافاسكربت داخل بايثون بأسماء عربية: ترجمة JSX وTypeScript.",
  "entry": "dukpy_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
